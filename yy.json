@@ -238,6 +238,68 @@
       "jar": "https://qiniu.gongxueyun.com/upload/7297901/2026-12-15/avatar/703573052_5_1797318798742.jar;md5;322eb74e7c0bb9d768e690f13ece6af1"
     },
     {
+      "key": "WexAiReBo",
+      "name": "备选 · 热播秒播 · 王二小",
+      "type": 3,
+      "api": "csp_WexAiReBoGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0
+    },
+    {
+      "key": "WexAiGuaZi",
+      "name": "备选 · 瓜子秒播 · 王二小",
+      "type": 3,
+      "api": "csp_WexAiGuaZiGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0
+    },
+    {
+      "key": "WexAiPingGuo",
+      "name": "备选 · 苹果秒播 · 王二小",
+      "type": 3,
+      "api": "csp_WexAiPingGuoGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0
+    },
+    {
+      "key": "WexAiWenCai",
+      "name": "备选 · 文才秒播 · 王二小",
+      "type": 3,
+      "api": "csp_WexAiWenCaiGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0
+    },
+    {
+      "key": "AppV7 | 大师兄",
+      "name": "备选 · 师兄秒播 · 王二小",
+      "type": 3,
+      "api": "csp_WexAppV7Guard",
+      "searchable": 1,
+      "changeable": 0,
+      "ext": {
+        "config": "https://9280.kstore.vip/AppV7Dsx",
+        "proxyImg": false
+      },
+      "timeout": 120
+    },
+    {
+      "key": "AppV7 | 小黄人",
+      "name": "备选 · 黄人秒播 · 王二小",
+      "type": 3,
+      "api": "csp_WexAppV7Guard",
+      "searchable": 1,
+      "changeable": 0,
+      "ext": {
+        "config": "https://9280.kstore.vip/AppV7Xhr",
+        "proxyImg": false
+      },
+      "timeout": 120
+    },
+    {
       "key": "玩偶",
       "name": "夸克原画 · 玩偶（需登录）",
       "type": 3,
