@@ -260,12 +260,11 @@
       "quickSearch": 0
     },
     {
-      "key": "魔法豆瓣QQ320336300",
+      "key": "豆瓣",
       "name": "🤓QQ群:320336300┃新版：https://link3.cc/2150",
       "type": 3,
       "api": "csp_Douban",
-      "searchable": 0,
-      "jar": "http://w.junce.dpdns.org/addd.jpg;md5;26460a180c6115340bb009cbbe69ac3d"
+      "searchable": 0
     },
     {
       "key": "潮流",
