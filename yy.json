@@ -260,28 +260,6 @@
       "quickSearch": 0
     },
     {
-      "key": "豆瓣",
-      "name": "魔法 · 豆瓣",
-      "type": 3,
-      "api": "csp_Douban",
-      "searchable": 0,
-      "jar": "http://w.junce.dpdns.org/addd.jpg;md5;26460a180c6115340bb009cbbe69ac3d"
-    },
-    {
-      "key": "潮流",
-      "name": "魔法 · 潮流",
-      "type": 3,
-      "api": "csp_AppRJ",
-      "ext": "http://v.rbotv.cn",
-      "jar": "http://w.junce.dpdns.org/addd.jpg;md5;26460a180c6115340bb009cbbe69ac3d"
-    },
-    {
-      "key": "裤佬体育",
-      "name": "魔法 · 裤佬体育",
-      "type": 1,
-      "api": "https://7952.kstore.vip/JAR/lib/genxin.json"
-    },
-    {
       "key": "干饭",
       "name": "魔法 · 干饭",
       "type": 3,
@@ -407,16 +385,6 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://www.czzy89.com",
-      "jar": "http://w.junce.dpdns.org/addd.jpg;md5;26460a180c6115340bb009cbbe69ac3d"
-    },
-    {
-      "key": "push_agent",
-      "name": "魔法 · push_agent",
-      "type": 3,
-      "api": "csp_Push",
-      "playerType": "1",
-      "searchable": 0,
-      "ext": ".json/txt/ken.txt",
       "jar": "http://w.junce.dpdns.org/addd.jpg;md5;26460a180c6115340bb009cbbe69ac3d"
     }
   ],
