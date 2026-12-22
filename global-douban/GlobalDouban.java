@@ -1,6 +1,7 @@
 package com.github.catvod.spider;
 
 import android.content.Context;
+import android.net.Uri;
 import android.util.Base64;
 import com.github.catvod.crawler.Spider;
 import org.json.JSONArray;
@@ -44,6 +45,8 @@ public final class GlobalDouban extends Spider {
         if (rows != null) for (int i = 0; i < rows.length(); i++) {
             JSONObject row = rows.optJSONObject(i);
             if (row == null || row.optInt("searchable", 1) == 0) continue;
+            row.put("key", decode(row.optString("key")));
+            row.put("name", decode(row.optString("name")));
             providers.add(row);
             if ("GlobalDouban".equals(row.optString("key"))) douban = row;
         }
@@ -58,7 +61,7 @@ public final class GlobalDouban extends Spider {
         JSONArray classes = home.optJSONArray("class");
         JSONArray list = new JSONArray();
         if (classes != null) {
-            for (int i = 0; i < Math.min(classes.length(), 4); i++) {
+            for (int i = 0; i < Math.min(classes.length(), 1); i++) {
                 JSONObject c = classes.optJSONObject(i);
                 if (c == null) continue;
                 appendDoubanList(list, call(douban, "categoryContent", c.optString("type_id"), "1", false, new HashMap<String,String>()));
@@ -73,7 +76,7 @@ public final class GlobalDouban extends Spider {
         JSONArray list = new JSONArray();
         JSONObject home = json(call(douban, "homeContent", false));
         JSONArray classes = home == null ? null : home.optJSONArray("class");
-        if (classes != null) for (int i = 0; i < Math.min(4, classes.length()); i++) {
+        if (classes != null) for (int i = 0; i < Math.min(1, classes.length()); i++) {
             JSONObject c = classes.optJSONObject(i);
             if (c != null) appendDoubanList(list, call(douban, "categoryContent", c.optString("type_id"), "1", false, new HashMap<String,String>()));
             if (list.length() >= 32) break;
@@ -91,6 +94,7 @@ public final class GlobalDouban extends Spider {
 
     @Override public String searchContent(String query, boolean quick, String page) throws Exception {
         JSONArray out = new JSONArray();
+        Set<String> seenTitles = new HashSet<>();
         List<JSONObject> selected = new ArrayList<>();
         int cap = quick ? Math.min(12, providers.size()) : providers.size();
         for (int i = 0; i < cap; i++) selected.add(providers.get(i));
@@ -105,7 +109,11 @@ public final class GlobalDouban extends Spider {
                 if (item == null) continue;
                 JSONObject copy = new JSONObject(item.toString());
                 String sourceId = copy.optString("vod_id");
-                copy.put("vod_id", token(provider.optString("_providerKey"), sourceId));
+                String itemTitle = copy.optString("vod_name");
+                String resultId = token(provider.optString("_providerKey"), sourceId);
+                if (!itemTitle.isEmpty() && !seenTitles.add(norm(itemTitle))) continue;
+                TITLES.put(resultId, itemTitle);
+                copy.put("vod_id", resultId);
                 copy.put("vod_remarks", provider.optString("_providerName") + " · " + copy.optString("vod_remarks"));
                 out.put(copy);
             }
@@ -117,8 +125,8 @@ public final class GlobalDouban extends Spider {
         if (ids == null || ids.isEmpty()) return new JSONObject().put("list", new JSONArray()).toString();
         String id = ids.get(0);
         Decoded decoded = untoken(id);
-        if (decoded != null) return directDetail(decoded);
         String title = TITLES.get(id);
+        if (title == null && decoded != null) return directDetail(decoded);
         if (title == null || title.trim().isEmpty()) return new JSONObject().put("list", new JSONArray()).toString();
         List<JSONObject> results = parallel(providers, p -> detailForTitle(p, title), 35);
         results.sort(Comparator.comparingInt(o -> {
@@ -288,6 +296,7 @@ public final class GlobalDouban extends Spider {
     private static JSONObject json(String s) { try { return new JSONObject(s); } catch (Throwable e) { return null; } }
     private static JSONObject firstVod(JSONObject o) { if (o == null) return null; JSONArray a = o.optJSONArray("list"); if (a != null && a.length() > 0) return a.optJSONObject(0); JSONObject v=o.optJSONObject("vod"); return v == null ? o : v; }
     private static String norm(String s) { return s == null ? "" : s.toLowerCase().replaceAll("[\\s\\p{Punct}·，。！？：；（）《》【】]+", "").replaceAll("(高清|蓝光|超清|全集|完整版)$", ""); }
+    private static String decode(String s) { return s != null && s.matches(".*%[0-9a-fA-F]{2}.*") ? Uri.decode(s) : s; }
     private static String join(String[] a) { StringBuilder s=new StringBuilder(); for(String v:a){if(s.length()>0)s.append("$$$");s.append(v);} return s.toString(); }
     private static String token(String key, String id) { return token(key, "", id); }
     private static String token(String key, String flag, String id) { try { JSONObject o=new JSONObject().put("k",key).put("f",flag).put("i",id); return "gd:"+Base64.encodeToString(o.toString().getBytes(StandardCharsets.UTF_8),Base64.URL_SAFE|Base64.NO_WRAP|Base64.NO_PADDING); } catch(Exception e){return id;} }
