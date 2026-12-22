@@ -1,0 +1,332 @@
+[
+  {
+    "key": "干饭",
+    "name": "01 魔法 · 干饭",
+    "type": 3,
+    "api": "csp_AppDrama2",
+    "ext": {
+      "appName": "小苹果",
+      "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB",
+      "dataKey": "S0VNDTJHOFHHCNMRAW5IV2TOS2PBPQ==",
+      "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
+      "pkg": "com.juechufsh.android.xpg1",
+      "host": "",
+      "site": "https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt",
+      "version": "1.0.0.3",
+      "decrypt": "0"
+    },
+    "jar": "http://w.junce.dpdns.org/addd.jpg;md5;26460a180c6115340bb009cbbe69ac3d"
+  },
+  {
+    "key": "潮流",
+    "name": "02 魔法 · 潮流",
+    "type": 3,
+    "api": "csp_AppRJ",
+    "ext": "http://v.rbotv.cn",
+    "jar": "http://w.junce.dpdns.org/addd.jpg;md5;26460a180c6115340bb009cbbe69ac3d"
+  },
+  {
+    "key": "GlobalDouban",
+    "name": "03 全局豆瓣",
+    "type": 3,
+    "api": "csp_Douban",
+    "searchable": 1,
+    "jar": "http://w.junce.dpdns.org/addd.jpg;md5;26460a180c6115340bb009cbbe69ac3d",
+    "quickSearch": 1,
+    "filterable": 1,
+    "changeable": 1
+  },
+  {
+    "key": "WexAiPingGuo",
+    "name": "04 苹果 · 王二小秒播",
+    "type": 3,
+    "api": "csp_WexAiPingGuoGuard",
+    "searchable": 1,
+    "quickSearch": 1,
+    "changeable": 0
+  },
+  {
+    "key": "AppV7 | 大师兄",
+    "name": "05 师兄 · 王二小秒播",
+    "type": 3,
+    "api": "csp_WexAppV7Guard",
+    "searchable": 1,
+    "changeable": 0,
+    "ext": {
+      "config": "https://9280.kstore.vip/AppV7Dsx",
+      "proxyImg": false
+    },
+    "timeout": 120
+  },
+  {
+    "key": "WexAiReBo",
+    "name": "06 热播 · 王二小秒播",
+    "type": 3,
+    "api": "csp_WexAiReBoGuard",
+    "searchable": 1,
+    "quickSearch": 1,
+    "changeable": 0
+  },
+  {
+    "key": "WexAiGuaZi",
+    "name": "07 瓜子 · 王二小秒播",
+    "type": 3,
+    "api": "csp_WexAiGuaZiGuard",
+    "searchable": 1,
+    "quickSearch": 1,
+    "changeable": 0
+  },
+  {
+    "key": "WexAiWenCai",
+    "name": "08 文才 · 王二小秒播",
+    "type": 3,
+    "api": "csp_WexAiWenCaiGuard",
+    "searchable": 1,
+    "quickSearch": 1,
+    "changeable": 0
+  },
+  {
+    "key": "AppRJ",
+    "name": "09 秒播 · 小米",
+    "type": 3,
+    "api": "csp_AppRJ",
+    "searchable": 1,
+    "quickSearch": 1,
+    "timeout": 12,
+    "ext": {
+      "site": "http://v.rbotv.cn",
+      "danmu": true,
+      "danmu_api": "https://dm.211.li/nonay"
+    },
+    "jar": "https://nim-nosdn.netease.im/NTE4NDEwOA%3D%3D/bmltYV8yMDg2MzU4NTY2MDJfMTc5NzU4MTMxMjI2OV8yZmI4ZmFlNS0yMDEyLTRiNTAtYTk0Yi1iNjk0NzZlYjBlNTI%3D;md5;262b2f376e8fdf2a022253f699dc4492"
+  },
+  {
+    "key": "下饭",
+    "name": "10 下饭 · 王二小",
+    "type": 3,
+    "api": "csp_WexAiJuXiaFanGuard",
+    "searchable": 1,
+    "quickSearch": 1,
+    "changeable": 0
+  },
+  {
+    "key": "WexAiJuZhi",
+    "name": "11 橘汁 · 王二小 4K",
+    "type": 3,
+    "api": "csp_WexAiJuZhiGuard",
+    "searchable": 1,
+    "quickSearch": 1,
+    "changeable": 0
+  },
+  {
+    "key": "WexAiGuLu",
+    "name": "12 咕噜 · 王二小 4K",
+    "type": 3,
+    "api": "csp_WexAiGuLuGuard",
+    "searchable": 1,
+    "quickSearch": 1,
+    "changeable": 0
+  },
+  {
+    "name": "13 金牌 · 嗷呜",
+    "key": "JinPai",
+    "type": 3,
+    "api": "csp_JinPaiAmns",
+    "searchable": 1,
+    "quickSearch": 1,
+    "changeable": 1,
+    "jar": "https://nos.netease.com/vcloud-statistic/nrtc/e9f0b09b-f21d-4da7-935d-5c23f864a50b.png;md5;3d645ecf0e8b21abf01c40f4f70d9df3"
+  },
+  {
+    "key": "半日99",
+    "name": "14 半日 · 小米",
+    "type": 3,
+    "api": "csp_App99",
+    "ext": {
+      "host": "http://103.217.190.91:19987/app/bn",
+      "appkey": "https://gh-proxy.org/raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/d1f0c269eab74d93821fffc9befdbbba",
+      "versionName": "https://gh-proxy.org/raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/3.5.8",
+      "name": "https://gh-proxy.org/raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/半日闲",
+      "package": "https://gh-proxy.org/raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/com.yf.lelian",
+      "buildNumber": "2001",
+      "buildSignature": "https://gh-proxy.org/raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/A40DA80A59D170CAA950CF15C18C454D47A39B26989D8B640ECD745BA71BF5DC",
+      "danmu": true,
+      "danmu_api": "https://dm.211.li/nonay"
+    },
+    "jar": "https://nim-nosdn.netease.im/NTE4NDEwOA%3D%3D/bmltYV8yMDg2MzU4NTY2MDJfMTc5NzU4MTMxMjI2OV8yZmI4ZmFlNS0yMDEyLTRiNTAtYTk0Yi1iNjk0NzZlYjBlNTI%3D;md5;262b2f376e8fdf2a022253f699dc4492"
+  },
+  {
+    "key": "ShanJu",
+    "name": "15 闪剧 · 小米",
+    "type": 3,
+    "api": "csp_ShanJu",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 0,
+    "timeout": 15,
+    "ext": {},
+    "jar": "https://nim-nosdn.netease.im/NTE4NDEwOA%3D%3D/bmltYV8yMDg2MzU4NTY2MDJfMTc5NzU4MTMxMjI2OV8yZmI4ZmFlNS0yMDEyLTRiNTAtYTk0Yi1iNjk0NzZlYjBlNTI%3D;md5;262b2f376e8fdf2a022253f699dc4492"
+  },
+  {
+    "name": "16 韩剧 · 嗷呜",
+    "key": "Hxq",
+    "type": 3,
+    "api": "csp_HxqAmns",
+    "searchable": 1,
+    "quickSearch": 1,
+    "changeable": 1,
+    "jar": "https://nos.netease.com/vcloud-statistic/nrtc/e9f0b09b-f21d-4da7-935d-5c23f864a50b.png;md5;3d645ecf0e8b21abf01c40f4f70d9df3"
+  },
+  {
+    "key": "Mahua",
+    "name": "17 麻花 · 小米",
+    "type": 3,
+    "api": "csp_Mahua",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "jar": "https://nim-nosdn.netease.im/NTE4NDEwOA%3D%3D/bmltYV8yMDg2MzU4NTY2MDJfMTc5NzU4MTMxMjI2OV8yZmI4ZmFlNS0yMDEyLTRiNTAtYTk0Yi1iNjk0NzZlYjBlNTI%3D;md5;262b2f376e8fdf2a022253f699dc4492"
+  },
+  {
+    "key": "MaiTian",
+    "name": "18 麦田 · 小米",
+    "type": 3,
+    "api": "csp_MaiTian",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "changeable": 0,
+    "jar": "https://nim-nosdn.netease.im/NTE4NDEwOA%3D%3D/bmltYV8yMDg2MzU4NTY2MDJfMTc5NzU4MTMxMjI2OV8yZmI4ZmFlNS0yMDEyLTRiNTAtYTk0Yi1iNjk0NzZlYjBlNTI%3D;md5;262b2f376e8fdf2a022253f699dc4492"
+  },
+  {
+    "key": "KanJuMe",
+    "name": "19 世界 · 小米",
+    "type": 3,
+    "api": "csp_KanJuMe",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "ext": {
+      "danmu": true,
+      "danmu_api": "https://dm.211.li/nonay"
+    },
+    "jar": "https://nim-nosdn.netease.im/NTE4NDEwOA%3D%3D/bmltYV8yMDg2MzU4NTY2MDJfMTc5NzU4MTMxMjI2OV8yZmI4ZmFlNS0yMDEyLTRiNTAtYTk0Yi1iNjk0NzZlYjBlNTI%3D;md5;262b2f376e8fdf2a022253f699dc4492"
+  },
+  {
+    "key": "河马短剧",
+    "name": "20 河马短剧 · 潇洒 竖屏",
+    "type": 3,
+    "api": "csp_ShortHema",
+    "genre": "shortdrama",
+    "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261219/AnwM/0X0/12192156.png;md5;b6467886886bbef2da3671ba85c72530"
+  },
+  {
+    "key": "韩圈",
+    "name": "21 韩圈 · 肥猫",
+    "type": 3,
+    "api": "csp_Hxq",
+    "jar": "https://img2.gelonghui.com/library/e8e98-1943892b-5e65-47df-a8e0-5e11db6adde1.png;md5;e8e98bebfbddd850cf4e8cff101c3e58"
+  },
+  {
+    "key": "mino",
+    "name": "22 MiNO · 小米",
+    "type": 3,
+    "api": "csp_MiNO",
+    "searchable": 1,
+    "quickSearch": 0,
+    "filterable": 1,
+    "ext": {
+      "rotate_device": 1,
+      "auto_fallback": 1
+    },
+    "jar": "https://nim-nosdn.netease.im/NTE4NDEwOA%3D%3D/bmltYV8yMDg2MzU4NTY2MDJfMTc5NzU4MTMxMjI2OV8yZmI4ZmFlNS0yMDEyLTRiNTAtYTk0Yi1iNjk0NzZlYjBlNTI%3D;md5;262b2f376e8fdf2a022253f699dc4492"
+  },
+  {
+    "key": "星芽短剧",
+    "name": "23 星芽短剧 · 潇洒 竖屏",
+    "type": 3,
+    "api": "csp_ShortXingya",
+    "genre": "shortdrama",
+    "jar": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261219/AnwM/0X0/12192156.png;md5;b6467886886bbef2da3671ba85c72530"
+  },
+  {
+    "key": "DJHub",
+    "name": "24 短剧 · 摸鱼 竖屏",
+    "type": 3,
+    "api": "csp_DJHub",
+    "searchable": 1,
+    "quickSearch": 1,
+    "genre": "shortdrama",
+    "filterable": 1,
+    "changeable": 1,
+    "jar": "https://qiniu.gongxueyun.com/upload/7297901/2026-12-15/avatar/703573052_5_1797318798742.jar;md5;322eb74e7c0bb9d768e690f13ece6af1"
+  },
+  {
+    "key": "Wwys",
+    "name": "25 糯米 · 摸鱼",
+    "type": 3,
+    "api": "csp_Wwys",
+    "searchable": 1,
+    "filterable": 1,
+    "changeable": 1,
+    "ext": "https://vip.wwgz.cn:5200",
+    "jar": "https://qiniu.gongxueyun.com/upload/7297901/2026-12-15/avatar/703573052_5_1797318798742.jar;md5;322eb74e7c0bb9d768e690f13ece6af1"
+  },
+  {
+    "key": "共和国",
+    "name": "26 国国 · 小米",
+    "type": 3,
+    "api": "csp_Dmghg",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "jar": "https://nim-nosdn.netease.im/NTE4NDEwOA%3D%3D/bmltYV8yMDg2MzU4NTY2MDJfMTc5NzU4MTMxMjI2OV8yZmI4ZmFlNS0yMDEyLTRiNTAtYTk0Yi1iNjk0NzZlYjBlNTI%3D;md5;262b2f376e8fdf2a022253f699dc4492"
+  },
+  {
+    "key": "CZ",
+    "name": "27 厂长 · 摸鱼",
+    "type": 3,
+    "api": "csp_CZ",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 0,
+    "ext": {
+      "cookie": "",
+      "username": "",
+      "password": "",
+      "site": [
+        "https://www.cz4k.com",
+        "https://czzy.top",
+        "https://www.4kcz.com"
+      ]
+    },
+    "jar": "https://qiniu.gongxueyun.com/upload/7297901/2026-12-15/avatar/703573052_5_1797318798742.jar;md5;322eb74e7c0bb9d768e690f13ece6af1"
+  },
+  {
+    "key": "荐片",
+    "name": "28 荐片 · 肥猫",
+    "api": "csp_Jianpian",
+    "type": 3,
+    "playerType": "2",
+    "ext": "https://api.ztcgi.com",
+    "jar": "https://img2.gelonghui.com/library/e8e98-1943892b-5e65-47df-a8e0-5e11db6adde1.png;md5;e8e98bebfbddd850cf4e8cff101c3e58"
+  },
+  {
+    "key": "Duboku",
+    "name": "29 独播 · 摸鱼",
+    "type": 3,
+    "api": "csp_Duboku",
+    "searchable": 1,
+    "filterable": 1,
+    "changeable": 1,
+    "jar": "https://qiniu.gongxueyun.com/upload/7297901/2026-12-15/avatar/703573052_5_1797318798742.jar;md5;322eb74e7c0bb9d768e690f13ece6af1"
+  },
+  {
+    "key": "csp_Jpys",
+    "name": "33 魔法 · 金牌影视",
+    "type": 3,
+    "api": "csp_Jpys",
+    "ext": "https://m.sizhengxt.com",
+    "jar": "http://w.junce.dpdns.org/addd.jpg;md5;26460a180c6115340bb009cbbe69ac3d"
+  }
+]
