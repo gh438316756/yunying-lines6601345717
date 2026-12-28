@@ -51,30 +51,6 @@
     "changeable": 0
   },
   {
-    "key": "WexAiWenCai",
-    "name": "08 文才 · 王二小秒播",
-    "type": 3,
-    "api": "csp_WexAiWenCaiGuard",
-    "searchable": 1,
-    "quickSearch": 1,
-    "changeable": 0
-  },
-  {
-    "key": "AppRJ",
-    "name": "09 秒播 · 小米",
-    "type": 3,
-    "api": "csp_AppRJ",
-    "searchable": 1,
-    "quickSearch": 1,
-    "timeout": 12,
-    "ext": {
-      "site": "http://v.rbotv.cn",
-      "danmu": true,
-      "danmu_api": "https://dm.211.li/nonay"
-    },
-    "jar": "https://nim-nosdn.netease.im/NTE4NDEwOA%3D%3D/bmltYV8yMDg2MzU4NTY2MDJfMTc5NzU4MTMxMjI2OV8yZmI4ZmFlNS0yMDEyLTRiNTAtYTk0Yi1iNjk0NzZlYjBlNTI%3D;md5;262b2f376e8fdf2a022253f699dc4492"
-  },
-  {
     "key": "下饭",
     "name": "10 下饭 · 王二小",
     "type": 3,
@@ -91,16 +67,6 @@
     "searchable": 1,
     "quickSearch": 1,
     "changeable": 0
-  },
-  {
-    "name": "13 金牌 · 嗷呜",
-    "key": "JinPai",
-    "type": 3,
-    "api": "csp_JinPaiAmns",
-    "searchable": 1,
-    "quickSearch": 1,
-    "changeable": 1,
-    "jar": "https://nos.netease.com/vcloud-statistic/nrtc/e9f0b09b-f21d-4da7-935d-5c23f864a50b.png;md5;3d645ecf0e8b21abf01c40f4f70d9df3"
   },
   {
     "key": "半日99",
@@ -254,13 +220,5 @@
     "filterable": 1,
     "changeable": 1,
     "jar": "https://qiniu.gongxueyun.com/upload/7297901/2026-12-15/avatar/703573052_5_1797318798742.jar;md5;322eb74e7c0bb9d768e690f13ece6af1"
-  },
-  {
-    "key": "csp_Jpys",
-    "name": "33 魔法 · 金牌影视",
-    "type": 3,
-    "api": "csp_Jpys",
-    "ext": "https://m.sizhengxt.com",
-    "jar": "http://w.junce.dpdns.org/addd.jpg;md5;26460a180c6115340bb009cbbe69ac3d"
   }
 ]
