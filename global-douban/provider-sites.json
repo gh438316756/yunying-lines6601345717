@@ -1,31 +1,5 @@
 [
   {
-    "key": "干饭",
-    "name": "01 魔法 · 干饭",
-    "type": 3,
-    "api": "csp_AppDrama2",
-    "ext": {
-      "appName": "小苹果",
-      "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB",
-      "dataKey": "S0VNDTJHOFHHCNMRAW5IV2TOS2PBPQ==",
-      "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
-      "pkg": "com.juechufsh.android.xpg1",
-      "host": "",
-      "site": "https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt",
-      "version": "1.0.0.3",
-      "decrypt": "0"
-    },
-    "jar": "http://w.junce.dpdns.org/addd.jpg;md5;26460a180c6115340bb009cbbe69ac3d"
-  },
-  {
-    "key": "潮流",
-    "name": "02 魔法 · 潮流",
-    "type": 3,
-    "api": "csp_AppRJ",
-    "ext": "http://v.rbotv.cn",
-    "jar": "http://w.junce.dpdns.org/addd.jpg;md5;26460a180c6115340bb009cbbe69ac3d"
-  },
-  {
     "key": "GlobalDouban",
     "name": "03 全局豆瓣",
     "type": 3,
@@ -119,15 +93,6 @@
     "changeable": 0
   },
   {
-    "key": "WexAiGuLu",
-    "name": "12 咕噜 · 王二小 4K",
-    "type": 3,
-    "api": "csp_WexAiGuLuGuard",
-    "searchable": 1,
-    "quickSearch": 1,
-    "changeable": 0
-  },
-  {
     "name": "13 金牌 · 嗷呜",
     "key": "JinPai",
     "type": 3,
@@ -176,27 +141,6 @@
     "quickSearch": 1,
     "changeable": 1,
     "jar": "https://nos.netease.com/vcloud-statistic/nrtc/e9f0b09b-f21d-4da7-935d-5c23f864a50b.png;md5;3d645ecf0e8b21abf01c40f4f70d9df3"
-  },
-  {
-    "key": "Mahua",
-    "name": "17 麻花 · 小米",
-    "type": 3,
-    "api": "csp_Mahua",
-    "searchable": 1,
-    "quickSearch": 1,
-    "filterable": 1,
-    "jar": "https://nim-nosdn.netease.im/NTE4NDEwOA%3D%3D/bmltYV8yMDg2MzU4NTY2MDJfMTc5NzU4MTMxMjI2OV8yZmI4ZmFlNS0yMDEyLTRiNTAtYTk0Yi1iNjk0NzZlYjBlNTI%3D;md5;262b2f376e8fdf2a022253f699dc4492"
-  },
-  {
-    "key": "MaiTian",
-    "name": "18 麦田 · 小米",
-    "type": 3,
-    "api": "csp_MaiTian",
-    "searchable": 1,
-    "quickSearch": 1,
-    "filterable": 1,
-    "changeable": 0,
-    "jar": "https://nim-nosdn.netease.im/NTE4NDEwOA%3D%3D/bmltYV8yMDg2MzU4NTY2MDJfMTc5NzU4MTMxMjI2OV8yZmI4ZmFlNS0yMDEyLTRiNTAtYTk0Yi1iNjk0NzZlYjBlNTI%3D;md5;262b2f376e8fdf2a022253f699dc4492"
   },
   {
     "key": "KanJuMe",
@@ -271,16 +215,6 @@
     "changeable": 1,
     "ext": "https://vip.wwgz.cn:5200",
     "jar": "https://qiniu.gongxueyun.com/upload/7297901/2026-12-15/avatar/703573052_5_1797318798742.jar;md5;322eb74e7c0bb9d768e690f13ece6af1"
-  },
-  {
-    "key": "共和国",
-    "name": "26 国国 · 小米",
-    "type": 3,
-    "api": "csp_Dmghg",
-    "searchable": 1,
-    "quickSearch": 1,
-    "filterable": 1,
-    "jar": "https://nim-nosdn.netease.im/NTE4NDEwOA%3D%3D/bmltYV8yMDg2MzU4NTY2MDJfMTc5NzU4MTMxMjI2OV8yZmI4ZmFlNS0yMDEyLTRiNTAtYTk0Yi1iNjk0NzZlYjBlNTI%3D;md5;262b2f376e8fdf2a022253f699dc4492"
   },
   {
     "key": "CZ",
