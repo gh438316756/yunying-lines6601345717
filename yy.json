@@ -212,6 +212,10 @@
       "quickSearch": 1,
       "changeable": 0
     },
+    {"key":"cy_mino","name":"小凯主04┃3840","type":3,"api":"csp_MiNO","group":"4K","searchable":1,"quickSearch":1,"filterable":1,"jar":"https://raw.giteeusercontent.com/li-shengkai/qh/raw/master/spider.jar"},
+    {"key":"cy_hetun","name":"小凯主05┃3840","type":3,"api":"csp_Hetun","group":"4K","searchable":1,"quickSearch":1,"filterable":1,"jar":"https://raw.giteeusercontent.com/li-shengkai/qh/raw/master/spider.jar"},
+    {"key":"cy_tiantang","name":"小凯主06┃3840","type":3,"api":"csp_Tiantang","group":"4K","searchable":1,"quickSearch":1,"filterable":1,"jar":"https://raw.giteeusercontent.com/li-shengkai/qh/raw/master/spider.jar"},
+    {"key":"cy_xpg","name":"小凯主02┃1920","type":3,"api":"csp_Xpg","group":"影视","searchable":1,"quickSearch":1,"filterable":1,"jar":"https://raw.giteeusercontent.com/li-shengkai/qh/raw/master/spider.jar"},
     {
       "key": "AppV7 | 大师兄",
       "name": "05 师兄 · 王二小秒播",
