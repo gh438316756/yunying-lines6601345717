@@ -65,8 +65,28 @@
       "jar": "https://raw.giteeusercontent.com/li-shengkai/qh/raw/master/spider.jar"
     },
     {
+      "key": "干饭",
+      "name": "07  魔法 · 干饭",
+      "type": 3,
+      "api": "csp_AppDrama2",
+      "ext": {
+        "appName": "小苹果",
+        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB",
+        "dataKey": "S0VNDTJHOFHHCNMRAW5IV2TOS2PBPQ==",
+        "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
+        "pkg": "com.juechufsh.android.xpg1",
+        "host": "",
+        "site": "https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt",
+        "version": "1.0.0.3",
+        "decrypt": "0"
+      },
+      "searchable": 1,
+      "quickSearch": 1,
+      "jar": "https://w.junce.dpdns.org/addd.jpg;md5;26460a180c6115340bb009cbbe69ac3d"
+    },
+    {
       "key": "AppV7 | 大师兄",
-      "name": "07  师兄 · 王二小秒播",
+      "name": "08  师兄 · 王二小秒播",
       "type": 3,
       "api": "csp_WexAppV7Guard",
       "searchable": 1,
@@ -80,7 +100,7 @@
     },
     {
       "key": "mp5",
-      "name": "08  魔法 · 高清片库",
+      "name": "09  魔法 · 高清片库",
       "type": 1,
       "searchable": 1,
       "quickSearch": 1,
@@ -133,7 +153,7 @@
     },
     {
       "key": "hanju",
-      "name": "09  韩剧 · 小米",
+      "name": "10  韩剧 · 小米",
       "type": 3,
       "api": "csp_HanJuTV",
       "searchable": 0,
@@ -146,7 +166,7 @@
     },
     {
       "key": "GlobalDouban",
-      "name": "10  全局豆瓣",
+      "name": "11  全局豆瓣",
       "type": 3,
       "api": "csp_GlobalDouban",
       "searchable": 1,
@@ -172,6 +192,25 @@
             "ext": "http://v.rbotv.cn",
             "jar": "https://w.junce.dpdns.org/addd.jpg;md5;26460a180c6115340bb009cbbe69ac3d",
             "priority": 2,
+            "searchable": 1
+          },
+          {
+            "key": "干饭",
+            "name": "03  魔法 · 干饭",
+            "api": "csp_AppDrama2",
+            "ext": {
+              "appName": "小苹果",
+              "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB",
+              "dataKey": "S0VNDTJHOFHHCNMRAW5IV2TOS2PBPQ==",
+              "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
+              "pkg": "com.juechufsh.android.xpg1",
+              "host": "",
+              "site": "https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt",
+              "version": "1.0.0.3",
+              "decrypt": "0"
+            },
+            "jar": "https://w.junce.dpdns.org/addd.jpg;md5;26460a180c6115340bb009cbbe69ac3d",
+            "priority": 3,
             "searchable": 1
           },
           {
@@ -374,7 +413,7 @@
     },
     {
       "key": "WexAiPingGuo",
-      "name": "11  苹果 · 王二小秒播",
+      "name": "12  苹果 · 王二小秒播",
       "type": 3,
       "api": "csp_WexAiPingGuoGuard",
       "searchable": 1,
@@ -383,7 +422,7 @@
     },
     {
       "key": "AppV7_Dsx",
-      "name": "12  师兄 · 小米",
+      "name": "13  师兄 · 小米",
       "type": 3,
       "api": "csp_DaShiXiong",
       "searchable": 0,
@@ -394,7 +433,7 @@
     },
     {
       "key": "下饭",
-      "name": "13  下饭 · 王二小",
+      "name": "14  下饭 · 王二小",
       "type": 3,
       "api": "csp_WexAiJuXiaFanGuard",
       "searchable": 1,
@@ -403,7 +442,7 @@
     },
     {
       "key": "WexAiGuaZi",
-      "name": "14  瓜子",
+      "name": "15  瓜子",
       "type": 3,
       "api": "csp_WexAiGuaZiGuard",
       "searchable": 1,
@@ -412,7 +451,7 @@
     },
     {
       "key": "Duboku",
-      "name": "15  独播",
+      "name": "16  独播",
       "type": 3,
       "api": "csp_Duboku",
       "searchable": 1,
@@ -423,7 +462,7 @@
     },
     {
       "key": "CZ",
-      "name": "16  厂长",
+      "name": "17  厂长",
       "type": 3,
       "api": "csp_CZ",
       "searchable": 1,
@@ -443,7 +482,7 @@
     },
     {
       "key": "csp_Jpys",
-      "name": "17  极品",
+      "name": "18  极品",
       "type": 3,
       "api": "csp_Jpys",
       "ext": "https://m.sizhengxt.com",
@@ -453,7 +492,7 @@
     },
     {
       "key": "csp_SaoHuo",
-      "name": "18  烧火",
+      "name": "19  烧火",
       "type": 3,
       "api": "csp_SaoHuo",
       "playerType": 2,
@@ -464,7 +503,7 @@
     },
     {
       "key": "WexAiJuZhi",
-      "name": "19  橘汁",
+      "name": "20  橘汁",
       "type": 3,
       "api": "csp_WexAiJuZhiGuard",
       "searchable": 1,
@@ -473,7 +512,7 @@
     },
     {
       "key": "WexAiGuLu",
-      "name": "20  咕噜",
+      "name": "21  咕噜",
       "type": 3,
       "api": "csp_WexAiGuLuGuard",
       "searchable": 1,
@@ -482,7 +521,7 @@
     },
     {
       "key": "WexAiWenCai",
-      "name": "21  文才",
+      "name": "22  文才",
       "type": 3,
       "api": "csp_WexAiWenCaiGuard",
       "searchable": 1,
@@ -490,7 +529,7 @@
       "changeable": 0
     },
     {
-      "name": "22  金牌",
+      "name": "23  金牌",
       "key": "JinPai",
       "type": 3,
       "api": "csp_JinPaiAmns",
@@ -500,7 +539,7 @@
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/e9f0b09b-f21d-4da7-935d-5c23f864a50b.png;md5;3d645ecf0e8b21abf01c40f4f70d9df3"
     },
     {
-      "name": "23  韩剧",
+      "name": "24  韩剧",
       "key": "Hxq",
       "type": 3,
       "api": "csp_HxqAmns",
@@ -511,7 +550,7 @@
     },
     {
       "key": "韩圈",
-      "name": "24  韩圈",
+      "name": "25  韩圈",
       "type": 3,
       "api": "csp_Hxq",
       "searchable": 1,
@@ -520,7 +559,7 @@
     },
     {
       "key": "半日99",
-      "name": "25  半日",
+      "name": "26  半日",
       "type": 3,
       "api": "csp_App99",
       "ext": {
@@ -540,7 +579,7 @@
     },
     {
       "key": "风云",
-      "name": "26  风云",
+      "name": "27  风云",
       "type": 3,
       "api": "csp_FyGuard",
       "ext": {
@@ -554,7 +593,7 @@
     },
     {
       "key": "糯米",
-      "name": "27  糯米",
+      "name": "28  糯米",
       "type": 3,
       "api": "csp_NmyswvGuard",
       "timeout": 15,
@@ -565,7 +604,7 @@
     },
     {
       "key": "WexAiBoBo",
-      "name": "28  伯伯",
+      "name": "29  伯伯",
       "type": 3,
       "api": "csp_WexAiBoBoGuard",
       "searchable": 1,
@@ -574,7 +613,7 @@
     },
     {
       "key": "WexAiIkanBot",
-      "name": "29  爱看",
+      "name": "30  爱看",
       "type": 3,
       "api": "csp_WexAiIkanBotGuard",
       "searchable": 1,
@@ -583,7 +622,7 @@
     },
     {
       "key": "AnimeCiYuanCheng",
-      "name": "30  次元城",
+      "name": "31  次元城",
       "type": 3,
       "api": "csp_AnimeCiYuanChengGuard",
       "searchable": 1,
@@ -592,7 +631,7 @@
     },
     {
       "key": "河马短剧",
-      "name": "31  河马短剧",
+      "name": "32  河马短剧",
       "type": 3,
       "api": "csp_ShortHema",
       "genre": "shortdrama",
@@ -602,7 +641,7 @@
     },
     {
       "key": "星芽短剧",
-      "name": "32  星芽短剧",
+      "name": "33  星芽短剧",
       "type": 3,
       "api": "csp_ShortXingya",
       "genre": "shortdrama",
@@ -612,7 +651,7 @@
     },
     {
       "key": "DJHub",
-      "name": "33  短剧",
+      "name": "34  短剧",
       "type": 3,
       "api": "csp_DJHub",
       "searchable": 1,
@@ -624,7 +663,7 @@
     },
     {
       "key": "WexAiReBo",
-      "name": "34  热播 · 王二小秒播",
+      "name": "35  热播 · 王二小秒播",
       "type": 3,
       "api": "csp_WexAiReBoGuard",
       "searchable": 1,
@@ -634,7 +673,7 @@
     },
     {
       "key": "AppRJ",
-      "name": "35  秒播 · 小米",
+      "name": "36  秒播 · 小米",
       "type": 3,
       "api": "csp_AppRJ",
       "searchable": 1,
@@ -649,7 +688,7 @@
     },
     {
       "key": "ShanJu",
-      "name": "36  闪剧 · 小米",
+      "name": "37  闪剧 · 小米",
       "type": 3,
       "api": "csp_ShanJu",
       "searchable": 1,
@@ -661,7 +700,7 @@
     },
     {
       "key": "Mahua",
-      "name": "37  麻花 · 小米",
+      "name": "38  麻花 · 小米",
       "type": 3,
       "api": "csp_Mahua",
       "searchable": 1,
@@ -671,7 +710,7 @@
     },
     {
       "key": "MaiTian",
-      "name": "38  麦田 · 小米",
+      "name": "39  麦田 · 小米",
       "type": 3,
       "api": "csp_MaiTian",
       "searchable": 1,
@@ -682,7 +721,7 @@
     },
     {
       "key": "KanJuMe",
-      "name": "39  世界 · 小米",
+      "name": "40  世界 · 小米",
       "type": 3,
       "api": "csp_KanJuMe",
       "searchable": 1,
@@ -696,7 +735,7 @@
     },
     {
       "key": "Wwys",
-      "name": "40  糯米 · 摸鱼",
+      "name": "41  糯米 · 摸鱼",
       "type": 3,
       "api": "csp_Wwys",
       "searchable": 1,
@@ -707,7 +746,7 @@
     },
     {
       "key": "共和国",
-      "name": "41  国国 · 小米",
+      "name": "42  国国 · 小米",
       "type": 3,
       "api": "csp_Dmghg",
       "searchable": 1,
@@ -717,7 +756,7 @@
     },
     {
       "key": "荐片",
-      "name": "42  荐片 · 肥猫",
+      "name": "43  荐片 · 肥猫",
       "api": "csp_Jianpian",
       "type": 3,
       "playerType": "2",
@@ -726,7 +765,7 @@
     },
     {
       "key": "玩偶",
-      "name": "43  夸克原画 · 玩偶（需登录）",
+      "name": "44  夸克原画 · 玩偶（需登录）",
       "type": 3,
       "api": "csp_AiNewWoggGuard",
       "searchable": 0,
@@ -736,7 +775,7 @@
     },
     {
       "key": "Wexconfig",
-      "name": "44  夸克登录 · 王二小配置中心",
+      "name": "45  夸克登录 · 王二小配置中心",
       "type": 3,
       "api": "csp_PanConfigGuard",
       "searchable": 0,
