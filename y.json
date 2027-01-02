@@ -835,11 +835,11 @@
       "name": "备用 · 16 韩剧 · 嗷呜",
       "key": "Hxq",
       "type": 3,
-      "api": "csp_HxqAmns",
+      "api": "csp_Hxq",
       "searchable": 0,
       "quickSearch": 0,
       "changeable": 0,
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/e9f0b09b-f21d-4da7-935d-5c23f864a50b.png;md5;3d645ecf0e8b21abf01c40f4f70d9df3"
+      "jar": "https://w.junce.dpdns.org/addd.jpg;md5;26460a180c6115340bb009cbbe69ac3d"
     },
     {
       "key": "KanJuMe",
@@ -997,12 +997,11 @@
       "name": "备用 · 点播 · 鸣泉 · APP",
       "key": "dg2_AppV7Mtq",
       "type": 3,
-      "api": "csp_AppV7Amns",
+      "api": "csp_Mtq",
       "searchable": 0,
       "quickSearch": 0,
       "changeable": 0,
-      "ext": "AppV7Mtq",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/e9f0b09b-f21d-4da7-935d-5c23f864a50b.png;md5;3d645ecf0e8b21abf01c40f4f70d9df3"
+      "jar": "https://file.ljcdn.com/psd-sinan-file/prod/appeal_evidence/18366CBAF5344644BE41F38794D61B3F/WFfpcP.jar;md5;1b8ee310e5eb6e933e7c73e737aa527b"
     },
     {
       "name": "备用 · 点播 · 琳琅 · APP",
